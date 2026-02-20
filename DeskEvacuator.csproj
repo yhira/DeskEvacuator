@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <!-- Windows専用GUIアプリ（コンソールウィンドウ非表示） -->
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AllowUnsafeBlocks>false</AllowUnsafeBlocks>
+    <AssemblyName>DeskEvacuator</AssemblyName>
+    <RootNamespace>DeskEvacuator</RootNamespace>
+    <!-- EXEに埋め込むアイコンファイル -->
+    <ApplicationIcon>desktop.ico</ApplicationIcon>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <Optimize>true</Optimize>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- アイコン抽出用の一時プロジェクトをビルドから除外する -->
+    <Compile Remove="_tmp_icon\**" />
+    <None Remove="_tmp_icon\**" />
+    <EmbeddedResource Remove="_tmp_icon\**" />
+    <Content Remove="_tmp_icon\**" />
+  </ItemGroup>
+
+</Project>

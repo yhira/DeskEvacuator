@@ -1,0 +1,25 @@
+# ビルド成果物
+bin/
+obj/
+
+# アイコン抽出用の一時プロジェクト・スクリプト（不要なため除外）
+_tmp_icon/
+extract_icon.ps1
+ExtractIcon.csx
+build.log
+
+# Visual Studio / Rider 一時ファイル
+.vs/
+*.user
+*.suo
+*.rsuser
+.idea/
+
+# アイコン抽出用の一時プロジェクト（不要なため除外）
+_tmp_icon/
+
+# ビルドログ
+*.log
+
+# NuGet
+*.nupkg
